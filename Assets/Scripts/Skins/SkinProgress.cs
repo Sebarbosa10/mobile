@@ -29,19 +29,38 @@ public static class SkinProgress
         }
     }
 
+#if UNITY_EDITOR
+    // Solo en el editor: Tools > Debug > Desbloquear todas las skins y fondos. No toca el progreso
+    // guardado, así que al apagarlo todo vuelve a como estaba. En la build esto no existe.
+    public const string DebugUnlockAllPref = "HoopRush.Debug.UnlockAll";
+
+    private static bool DebugUnlockAll =>
+        UnityEditor.EditorPrefs.GetBool(DebugUnlockAllPref, true);
+#else
+    private const bool DebugUnlockAll = false;
+#endif
+
     public static bool IsUnlocked(BallSkin skin) =>
-        skin != null && (skin.unlock.type == UnlockType.Default || Unlocked.Contains(Key("ball", skin.id)));
+        skin != null && (DebugUnlockAll || IsUnlockedSaved(skin));
 
     public static bool IsUnlocked(BackgroundTheme theme) =>
-        theme != null && (theme.unlock.type == UnlockType.Default || Unlocked.Contains(Key("theme", theme.id)));
+        theme != null && (DebugUnlockAll || IsUnlockedSaved(theme));
 
+    private static bool IsUnlockedSaved(BallSkin skin) =>
+        skin.unlock.type == UnlockType.Default || Unlocked.Contains(Key("ball", skin.id));
+
+    private static bool IsUnlockedSaved(BackgroundTheme theme) =>
+        theme.unlock.type == UnlockType.Default || Unlocked.Contains(Key("theme", theme.id));
+
+    // Si lo equipado ya no está desbloqueado (por ejemplo, después de apagar el debug), vuelve al de base
     public static string EquippedBallId
     {
         get
         {
             SkinDatabase db = SkinDatabase.Instance;
             string fallback = db != null && db.DefaultBall != null ? db.DefaultBall.id : "";
-            return PlayerPrefs.GetString(BallKey, fallback);
+            string id = PlayerPrefs.GetString(BallKey, fallback);
+            return db == null || IsUnlocked(db.GetBall(id)) ? id : fallback;
         }
     }
 
@@ -51,7 +70,8 @@ public static class SkinProgress
         {
             SkinDatabase db = SkinDatabase.Instance;
             string fallback = db != null && db.DefaultTheme != null ? db.DefaultTheme.id : "";
-            return PlayerPrefs.GetString(ThemeKey, fallback);
+            string id = PlayerPrefs.GetString(ThemeKey, fallback);
+            return db == null || IsUnlocked(db.GetTheme(id)) ? id : fallback;
         }
     }
 
@@ -107,7 +127,7 @@ public static class SkinProgress
 
         foreach (BallSkin ball in db.balls)
         {
-            if (ball != null && !IsUnlocked(ball) && ball.unlock.IsMet())
+            if (ball != null && !IsUnlockedSaved(ball) && ball.unlock.IsMet())
             {
                 Unlocked.Add(Key("ball", ball.id));
                 count++;
@@ -116,7 +136,7 @@ public static class SkinProgress
 
         foreach (BackgroundTheme theme in db.themes)
         {
-            if (theme != null && !IsUnlocked(theme) && theme.unlock.IsMet())
+            if (theme != null && !IsUnlockedSaved(theme) && theme.unlock.IsMet())
             {
                 Unlocked.Add(Key("theme", theme.id));
                 count++;

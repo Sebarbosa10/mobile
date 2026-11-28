@@ -32,6 +32,7 @@ public sealed class SessionAudio : MonoBehaviour
                 if (behaviour is IGameSession found && behaviour.isActiveAndEnabled)
                 {
                     behaviour.gameObject.AddComponent<SessionAudio>().Bind(found, scene);
+                    AudioManager.SetAmbienceActive(true);
                     return;
                 }
             }
@@ -40,6 +41,7 @@ public sealed class SessionAudio : MonoBehaviour
             {
                 AudioManager.SetMode(MusicMode.Menu);
                 AudioManager.SetPlayState(PlayState.Playing);
+                AudioManager.SetAmbienceActive(false);
                 return;
             }
         }
@@ -48,8 +50,11 @@ public sealed class SessionAudio : MonoBehaviour
     private void Bind(IGameSession gameSession, Scene scene)
     {
         session = gameSession;
-        isTimeAttack = session is TimedTargetChallengeController;
-        hasCarousel = FindInScene<ChallengeCarousel>(scene) != null;
+        // Contra reloj es cualquier desafío con límite de tiempo (Time Attack y Hoop Chase)
+        isTimeAttack = session.Challenge != null && session.Challenge.TimeLimit > 0f;
+
+        // ChallengeSelector apaga las raíces de los otros desafíos: solo cuenta el carrusel activo
+        hasCarousel = FindInScene<ChallengeCarousel>(scene, includeInactive: false) != null;
 
         AudioManager.SetMode(session.Mode == GameMode.Endless ? MusicMode.Endless
             : isTimeAttack ? MusicMode.TimeAttack : MusicMode.Challenge);
@@ -178,11 +183,11 @@ public sealed class SessionAudio : MonoBehaviour
         AudioManager.PlayStinger(stinger);
     }
 
-    private static T FindInScene<T>(Scene scene) where T : Component
+    private static T FindInScene<T>(Scene scene, bool includeInactive) where T : Component
     {
         foreach (GameObject root in scene.GetRootGameObjects())
         {
-            T found = root.GetComponentInChildren<T>(true);
+            T found = root.GetComponentInChildren<T>(includeInactive);
 
             if (found != null)
                 return found;

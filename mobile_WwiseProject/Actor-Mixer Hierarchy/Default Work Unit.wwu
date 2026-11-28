@@ -107,6 +107,13 @@
 							</ReferenceList>
 							<ChildrenList>
 								<Sound Name="ball_throw_01" ID="{BE0343CF-5C18-41B4-9479-F2B4A5991265}" ShortID="14881599">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-0.5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -251,6 +258,11 @@
 						<Sound Name="ball_air" ID="{8B300DA4-0F95-4E2C-93CD-34FAFB9C13B0}" ShortID="497867675">
 							<PropertyList>
 								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-4.5</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -339,6 +351,9 @@
 									</ModifierList>
 								</Property>
 								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-1.5</Value>
+									</ValueList>
 									<ModifierList>
 										<ModifierInfo>
 											<Modifier Name="" ID="{A3306069-7352-4A66-B036-9A75BF3A4094}">
@@ -467,6 +482,13 @@
 											</ActiveSourceList>
 										</Sound>
 										<Sound Name="ball_hit_rim_03" ID="{5F555BEA-C69A-4EFE-B494-E0A0F20C233A}" ShortID="176181887">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-1.5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -489,6 +511,13 @@
 											</ActiveSourceList>
 										</Sound>
 										<Sound Name="ball_hit_rim_04" ID="{059E116E-81F8-45AA-96CA-93B8F6A66DCC}" ShortID="203960431">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-2.5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -896,6 +925,13 @@
 											</ReferenceList>
 											<ChildrenList>
 												<Sound Name="ball_bounce_soft_01" ID="{E10C002C-F84F-4466-9769-8B187FBCB498}" ShortID="675117222">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64">
+															<ValueList>
+																<Value>-1.5</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -918,6 +954,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="ball_bounce_soft_02" ID="{9D17198A-814B-41FB-AE4F-7B267CA76BFA}" ShortID="1016690624">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64">
+															<ValueList>
+																<Value>-1.5</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -940,6 +983,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="ball_bounce_soft_03" ID="{54080E62-707B-4DAC-8060-25A802198E43}" ShortID="110743998">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64">
+															<ValueList>
+																<Value>-1.5</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1135,6 +1185,13 @@
 							</ChildrenList>
 						</RandomSequenceContainer>
 						<Sound Name="score_clean" ID="{87B228A6-EB8B-49F4-ACD1-77408F95665C}" ShortID="451024655">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5.5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1201,6 +1258,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="score_plus_one" ID="{2E105BDE-AF10-486A-84F7-6D857CABBB1D}" ShortID="28033576">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1262,6 +1326,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="score_flash" ID="{C1D4BA51-B024-406E-82CA-23BCE1916847}" ShortID="637586588">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-3.5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1284,6 +1355,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="miss_out" ID="{6649F458-2BAD-46A3-AD7B-736B448486F9}" ShortID="719885094">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-2.5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1383,6 +1461,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="timer_urgent" ID="{713C224F-E105-46A3-9B07-E5D7A64F7BDE}" ShortID="17494959">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-7</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1405,6 +1490,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="timer_reset" ID="{54C2FCF3-73D0-4908-B9F6-9B9FA9D5353A}" ShortID="723315807">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-4.5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1427,6 +1519,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="timer_out" ID="{4C1881AD-67EA-4F91-8D7E-9F219A6CD089}" ShortID="1065735270">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1449,6 +1548,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="hoop_shrink" ID="{F21CB591-DCE9-4BC8-962F-93CA3EBF97FE}" ShortID="693069173">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-1.5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1475,7 +1581,7 @@
 								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>-14</Value>
+										<Value>-13.5</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -1503,6 +1609,11 @@
 						<Sound Name="carousel_loop" ID="{166FBFCD-031A-4977-9A8B-67CD8B92C673}" ShortID="191818889">
 							<PropertyList>
 								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-13.5</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -1600,6 +1711,13 @@
 							</ReferenceList>
 							<ChildrenList>
 								<Sound Name="evasive_dash_01" ID="{758F3EE7-2BD6-40C6-A275-DC75EA961ABB}" ShortID="667617541">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-1</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1644,6 +1762,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="evasive_dash_03" ID="{0CBCA62F-DA74-4838-8F85-589D350253A7}" ShortID="451733522">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1668,6 +1793,13 @@
 							</ChildrenList>
 						</RandomSequenceContainer>
 						<Sound Name="challenge_start" ID="{62F6C9B9-ED4C-4D43-A7C2-3844966DCDF3}" ShortID="299992211">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-9.5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1728,6 +1860,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="ui_tap_primary" ID="{BB76DDA3-5599-408E-BEF7-CF99FB1CC561}" ShortID="882993664">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1772,6 +1911,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="ui_disabled" ID="{6790EA7A-C11D-4351-A7ED-79B08015E209}" ShortID="1034943833">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-1.5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1860,6 +2006,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="ui_pause_in" ID="{CF9ECEB2-99EA-4AE6-A37D-F3673BC51DF0}" ShortID="572685383">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5.5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1882,6 +2035,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="ui_pause_out" ID="{AADDCDCE-CF58-4456-AE36-F607B3E54437}" ShortID="683996982">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-8.5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1904,6 +2064,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="ui_panel_in" ID="{F1F363E2-EECB-483A-AA26-F822AF23D8D5}" ShortID="129482259">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-7.5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1926,6 +2093,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="ui_count_up" ID="{8B63C4C5-0A6F-46A2-BA97-4400524EF373}" ShortID="253180715">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-2</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1948,6 +2122,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="ui_progress_fill" ID="{495BE7A5-5606-4BD0-924B-58B877BE5DAF}" ShortID="224211243">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-9</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -1970,6 +2151,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="ui_unlock" ID="{FF4E3BDF-EBD8-4A69-B8FD-44BBF8310089}" ShortID="745187076">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1AD4BB6E-C254-48BF-A696-494816AD491F}"/>
@@ -2073,6 +2261,11 @@
 								<Sound Name="amb_plaza" ID="{7C22CD02-5001-4E99-B705-39B6C8AF0A16}" ShortID="839901709">
 									<PropertyList>
 										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-13.5</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
@@ -2098,6 +2291,11 @@
 								<Sound Name="amb_azotea" ID="{3469B744-8698-49F5-8B8E-52EF1FB32DDA}" ShortID="709945322">
 									<PropertyList>
 										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-14</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
@@ -2123,6 +2321,11 @@
 								<Sound Name="amb_playa" ID="{028ECA3A-7D9C-4988-8C90-533E33EA240B}" ShortID="109663305">
 									<PropertyList>
 										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-14</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
@@ -2148,6 +2351,11 @@
 								<Sound Name="amb_nevado" ID="{DABE6413-F906-47BE-B722-36876C4219F3}" ShortID="271188817">
 									<PropertyList>
 										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-14</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
@@ -2173,6 +2381,11 @@
 								<Sound Name="amb_desierto" ID="{610D14B2-1656-468D-904F-1F4EC65ADD65}" ShortID="739017200">
 									<PropertyList>
 										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-14</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
@@ -2198,6 +2411,11 @@
 								<Sound Name="amb_espacio" ID="{AE010A68-AB30-4917-8E40-085B974A36E7}" ShortID="899522413">
 									<PropertyList>
 										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-14</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">

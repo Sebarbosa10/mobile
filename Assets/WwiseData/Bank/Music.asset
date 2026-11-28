@@ -141,48 +141,18 @@ MonoBehaviour:
     LocalizedStreamingMediaValues:
       localizedMediaList:
       - media:
-        - m_AssetGUID: be98b3f32e8f9a3429c69ee3e6a56b01
-          m_SubObjectName: 
-          m_SubObjectType: 
-          m_SubObjectGUID: 
-          m_EditorAssetChanged: 0
-          id: 284942072
-        - m_AssetGUID: 327558840f36b8940ab90e6bf7656f24
-          m_SubObjectName: 
-          m_SubObjectType: 
-          m_SubObjectGUID: 
-          m_EditorAssetChanged: 0
-          id: 364965175
         - m_AssetGUID: 
           m_SubObjectName: 
           m_SubObjectType: 
           m_SubObjectGUID: 
           m_EditorAssetChanged: 0
           id: 416592740
-        - m_AssetGUID: e5586b3cfff5b464781629b5ab3951bf
-          m_SubObjectName: 
-          m_SubObjectType: 
-          m_SubObjectGUID: 
-          m_EditorAssetChanged: 0
-          id: 418870367
         - m_AssetGUID: 
           m_SubObjectName: 
           m_SubObjectType: 
           m_SubObjectGUID: 
           m_EditorAssetChanged: 0
           id: 456202160
-        - m_AssetGUID: cb652231c1c8bae438d2f60083278f11
-          m_SubObjectName: 
-          m_SubObjectType: 
-          m_SubObjectGUID: 
-          m_EditorAssetChanged: 0
-          id: 596691580
-        - m_AssetGUID: c3c1befb7e43fbb4695265b5cd45d817
-          m_SubObjectName: 
-          m_SubObjectType: 
-          m_SubObjectGUID: 
-          m_EditorAssetChanged: 0
-          id: 644153017
         - m_AssetGUID: 
           m_SubObjectName: 
           m_SubObjectType: 
@@ -195,12 +165,6 @@ MonoBehaviour:
           m_SubObjectGUID: 
           m_EditorAssetChanged: 0
           id: 709770189
-        - m_AssetGUID: 7d0249cd327c80a469042102ce657e5a
-          m_SubObjectName: 
-          m_SubObjectType: 
-          m_SubObjectGUID: 
-          m_EditorAssetChanged: 0
-          id: 788979685
   currentPlatformAssets:
     WwisePlatform: Android
     LocalizedBankKeys:

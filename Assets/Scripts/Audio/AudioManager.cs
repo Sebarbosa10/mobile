@@ -9,10 +9,9 @@ using UnityEngine.SceneManagement;
 // Se crea solo antes de cargar la primera escena y sobrevive a los cambios de escena.
 public sealed class AudioManager : MonoBehaviour
 {
-    // Desactivados mientras se revisa la mezcla: con false no se inicia la música (incluye los
-    // stingers) ni el ambiente. Volver a true para reactivarlos.
-    private const bool MusicEnabled = false;
-    private const bool AmbienceEnabled = false;
+    // Con false no se inicia la música (incluye los stingers) ni el ambiente
+    private const bool MusicEnabled = true;
+    private const bool AmbienceEnabled = true;
     private const bool HoopMoveLoopEnabled = true;
 
     public const string MusicVolumeKey = "Audio.MusicVolume";
@@ -34,6 +33,8 @@ public sealed class AudioManager : MonoBehaviour
     private int scoreStreak;
     private bool ballAirPlaying;
     private bool carouselPlaying;
+    private bool ambienceWanted;
+    private bool ambienceStarting;
     private bool ambienceStarted;
     private string currentThemeId;
     private AK.Wwise.Bank currentAmbienceBank;
@@ -357,11 +358,44 @@ public sealed class AudioManager : MonoBehaviour
         instance.currentAmbienceBank = bank;
 
         // Con el ambiente ya sonando, el switch (modo continuo) cambia solo al State nuevo
-        if (!instance.ambienceStarted)
-            instance.StartCoroutine(instance.StartWhenLoaded(instance.config.Play_Ambience, () => instance.ambienceStarted = true));
+        instance.UpdateAmbience();
 
         if (previous != null && previous != bank)
             instance.StartCoroutine(instance.UnloadLater(previous));
+    }
+
+    // El ambiente es parte de la cancha: suena en las partidas y no en el menú
+    public static void SetAmbienceActive(bool active)
+    {
+        if (!AmbienceEnabled || instance == null)
+            return;
+
+        instance.ambienceWanted = active;
+        instance.UpdateAmbience();
+    }
+
+    private void UpdateAmbience()
+    {
+        if (ambienceWanted && !ambienceStarted && !ambienceStarting && currentAmbienceBank != null)
+        {
+            ambienceStarting = true;
+            StartCoroutine(StartAmbience());
+        }
+        else if (!ambienceWanted && ambienceStarted)
+        {
+            config.Stop_Ambience.Post(gameObject);
+            ambienceStarted = false;
+        }
+    }
+
+    private IEnumerator StartAmbience()
+    {
+        yield return StartWhenLoaded(config.Play_Ambience, () => ambienceStarted = true);
+        ambienceStarting = false;
+
+        // Si mientras cargaba el banco se volvió al menú, se corta apenas arranca
+        if (ambienceStarted)
+            UpdateAmbience();
     }
 
     private IEnumerator UnloadLater(AK.Wwise.Bank bank)

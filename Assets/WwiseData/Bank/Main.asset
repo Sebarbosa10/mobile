@@ -1143,12 +1143,6 @@ MonoBehaviour:
           m_SubObjectGUID: 
           m_EditorAssetChanged: 0
           id: 31223932
-        - m_AssetGUID: c734723a5148dfb4b92953ec768ebd47
-          m_SubObjectName: 
-          m_SubObjectType: 
-          m_SubObjectGUID: 
-          m_EditorAssetChanged: 0
-          id: 49830671
         - m_AssetGUID: 
           m_SubObjectName: 
           m_SubObjectType: 
@@ -1221,12 +1215,6 @@ MonoBehaviour:
           m_SubObjectGUID: 
           m_EditorAssetChanged: 0
           id: 178224488
-        - m_AssetGUID: cfcc8827e242b584db99b1ae21ae02b4
-          m_SubObjectName: 
-          m_SubObjectType: 
-          m_SubObjectGUID: 
-          m_EditorAssetChanged: 0
-          id: 207063030
         - m_AssetGUID: 
           m_SubObjectName: 
           m_SubObjectType: 
@@ -1263,12 +1251,6 @@ MonoBehaviour:
           m_SubObjectGUID: 
           m_EditorAssetChanged: 0
           id: 279076994
-        - m_AssetGUID: c68b253cf1e69ce4daefe9209bc7a33e
-          m_SubObjectName: 
-          m_SubObjectType: 
-          m_SubObjectGUID: 
-          m_EditorAssetChanged: 0
-          id: 300589693
         - m_AssetGUID: 
           m_SubObjectName: 
           m_SubObjectType: 
@@ -1287,12 +1269,6 @@ MonoBehaviour:
           m_SubObjectGUID: 
           m_EditorAssetChanged: 0
           id: 355924840
-        - m_AssetGUID: b4766ad1e98d6774784608f7fd6ba578
-          m_SubObjectName: 
-          m_SubObjectType: 
-          m_SubObjectGUID: 
-          m_EditorAssetChanged: 0
-          id: 394124802
         - m_AssetGUID: 
           m_SubObjectName: 
           m_SubObjectType: 
@@ -1311,12 +1287,6 @@ MonoBehaviour:
           m_SubObjectGUID: 
           m_EditorAssetChanged: 0
           id: 430234834
-        - m_AssetGUID: 374ab5fef39a40f4c8eb6c510e314abd
-          m_SubObjectName: 
-          m_SubObjectType: 
-          m_SubObjectGUID: 
-          m_EditorAssetChanged: 0
-          id: 445611676
         - m_AssetGUID: 
           m_SubObjectName: 
           m_SubObjectType: 
@@ -1353,12 +1323,6 @@ MonoBehaviour:
           m_SubObjectGUID: 
           m_EditorAssetChanged: 0
           id: 557746558
-        - m_AssetGUID: 6ebcd4487769eab43bb6e9c90b4b533c
-          m_SubObjectName: 
-          m_SubObjectType: 
-          m_SubObjectGUID: 
-          m_EditorAssetChanged: 0
-          id: 605226269
         - m_AssetGUID: 
           m_SubObjectName: 
           m_SubObjectType: 

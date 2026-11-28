@@ -68,13 +68,7 @@ MonoBehaviour:
     - SFX
     LocalizedStreamingMediaValues:
       localizedMediaList:
-      - media:
-        - m_AssetGUID: b4766ad1e98d6774784608f7fd6ba578
-          m_SubObjectName: 
-          m_SubObjectType: 
-          m_SubObjectGUID: 
-          m_EditorAssetChanged: 0
-          id: 394124802
+      - media: []
   currentPlatformAssets:
     WwisePlatform: Android
     LocalizedBankKeys:
