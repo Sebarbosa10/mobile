@@ -17,6 +17,7 @@ public static class MobileBuildSettings
     private const string CompanyName = "Sebarbosa";
     private const string AndroidIdentifier = "com.sebarbosa.hooprush";
     private const string ApkPath = "Builds/HoopRush.apk";
+    private const string DevApkPath = "Builds/HoopRush_dev.apk";
     private const string AabPath = "Builds/HoopRush.aab";
 
     static MobileBuildSettings()
@@ -107,6 +108,13 @@ public static class MobileBuildSettings
         Build(ApkPath, appBundle: false);
     }
 
+    // Igual que el APK release pero con el contador de FPS y el Profiler conectables
+    [MenuItem("Tools/Build/Android APK (desarrollo)")]
+    private static void BuildAndroidDevelopmentApk()
+    {
+        Build(DevApkPath, appBundle: false, BuildOptions.Development | BuildOptions.ConnectWithProfiler);
+    }
+
     // Para subir a Google Play: exige IDs reales de anuncios y una keystore propia
     [MenuItem("Tools/Build/Android AAB (publicación)")]
     private static void BuildAndroidBundle()
@@ -126,7 +134,8 @@ public static class MobileBuildSettings
         Build(AabPath, appBundle: true);
     }
 
-    private static void Build(string path, bool appBundle)
+    // Sin opciones = build release: sin Development Build, aunque esté tildado en Build Settings
+    private static void Build(string path, bool appBundle, BuildOptions options = BuildOptions.None)
     {
         Directory.CreateDirectory("Builds");
 
@@ -138,7 +147,8 @@ public static class MobileBuildSettings
             scenes = EditorBuildSettings.scenes.Where(scene => scene.enabled).Select(scene => scene.path).ToArray(),
             locationPathName = path,
             target = BuildTarget.Android,
-            targetGroup = BuildTargetGroup.Android
+            targetGroup = BuildTargetGroup.Android,
+            options = options
         });
 
         EditorUserBuildSettings.buildAppBundle = previous;

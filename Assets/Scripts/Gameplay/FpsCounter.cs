@@ -3,7 +3,8 @@ using UnityEngine;
 
 public sealed class FpsCounter : MonoBehaviour
 {
-    private static readonly bool ShowInReleaseBuilds = true;
+    // Solo aparece en el editor y en builds de desarrollo (Tools > Build > Android APK (desarrollo))
+    private static readonly bool ShowInReleaseBuilds = false;
 
     private const float RefreshInterval = 0.25f;
     private const float WorstWindow = 1f;
