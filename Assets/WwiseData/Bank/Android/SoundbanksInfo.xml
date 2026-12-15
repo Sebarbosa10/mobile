@@ -216,7 +216,7 @@
 				</StateGroup>
 			</StateGroups>
 		</SoundBank>
-		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{DC7DD7A9-D878-DD03-C44C-2C7A78B069D9}">
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{CA5B074E-7CE3-615D-FF20-BD384C44297C}">
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
 			<Media>
@@ -790,7 +790,7 @@
 				</StateGroup>
 			</StateGroups>
 		</SoundBank>
-		<SoundBank Id="3991942870" Type="User" Language="SFX" Hash="{F7908094-D844-8DD6-CFDC-02A11030665B}">
+		<SoundBank Id="3991942870" Type="User" Language="SFX" Hash="{F23E43C3-2551-8E28-B4A3-547014A9B1C2}">
 			<ShortName>Music</ShortName>
 			<Path>Music.bnk</Path>
 			<Media>
@@ -916,5 +916,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{93613B3B-544C-D144-45B2-AE90A4BF3520}</FileHash>
+	<FileHash>{F4C7A674-9BC2-42D7-1C07-039303E46A24}</FileHash>
 </SoundBanksInfo>

@@ -197,7 +197,7 @@
 																								<PointList>
 																									<Point>
 																										<XPos>0</XPos>
-																										<YPos>-2.17641</YPos>
+																										<YPos>0</YPos>
 																										<Flags>5</Flags>
 																									</Point>
 																									<Point>
@@ -252,7 +252,7 @@
 													<MusicCue Name="Exit Cue" ID="{2643E5B4-3D15-4D57-A83B-057EDCE8D36F}">
 														<PropertyList>
 															<Property Name="CueType" Type="int16" Value="1"/>
-															<Property Name="TimeMs" Type="Real64" Value="25381.3625958832"/>
+															<Property Name="TimeMs" Type="Real64" Value="22588.2291666667"/>
 														</PropertyList>
 													</MusicCue>
 												</Local>
@@ -665,7 +665,7 @@
 							<ChildrenList>
 								<MusicSegment Name="mus_desafio" ID="{E21B3818-9C38-456D-A2E2-2C798BC50325}" ShortID="1002493004">
 									<PropertyList>
-										<Property Name="EndPosition" Type="Real64" Value="102890.921885996"/>
+										<Property Name="EndPosition" Type="Real64" Value="94000"/>
 										<Property Name="OverrideClockSettings" Type="bool" Value="True"/>
 									</PropertyList>
 									<ReferenceList>
@@ -720,12 +720,31 @@
 																			<Local>
 																				<MusicClip Name="mus_desafio" ID="{EFF5A946-5E59-4A9C-9210-7A98A813C8BB}">
 																					<PropertyList>
-																						<Property Name="EndTrimOffset" Type="Real64" Value="96000"/>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="94000"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="mus_desafio" ID="{834FA13F-C96A-4185-A95B-C0A9F5563DEB}"/>
 																					<PropertyCurveList>
+																						<PropertyCurve PropertyName="Highpass">
+																							<Curve Name="" ID="{74A3BCAF-85D8-4A81-A4E4-6C327E380F4D}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>0</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>94</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
 																						<PropertyCurve PropertyName="Lowpass">
 																							<Curve Name="" ID="{09A2B7F5-8F55-48CC-80EF-BA7D3999637C}">
 																								<PropertyList>
@@ -738,8 +757,8 @@
 																										<Flags>5</Flags>
 																									</Point>
 																									<Point>
-																										<XPos>96</XPos>
-																										<YPos>-69.64418</YPos>
+																										<XPos>94</XPos>
+																										<YPos>0</YPos>
 																										<Flags>37</Flags>
 																									</Point>
 																								</PointList>
@@ -757,8 +776,8 @@
 																										<Flags>5</Flags>
 																									</Point>
 																									<Point>
-																										<XPos>96</XPos>
-																										<YPos>-3.57417</YPos>
+																										<XPos>94</XPos>
+																										<YPos>0</YPos>
 																										<Flags>37</Flags>
 																									</Point>
 																								</PointList>
@@ -789,7 +808,7 @@
 													<MusicCue Name="Exit Cue" ID="{F1AAB184-A0BF-4E7D-99EB-880BFB63B8DF}">
 														<PropertyList>
 															<Property Name="CueType" Type="int16" Value="1"/>
-															<Property Name="TimeMs" Type="Real64" Value="95575.0440930249"/>
+															<Property Name="TimeMs" Type="Real64" Value="94000"/>
 														</PropertyList>
 													</MusicCue>
 												</Local>
@@ -847,7 +866,7 @@
 							<ChildrenList>
 								<MusicSegment Name="mus_contrarreloj" ID="{E01B7325-A53D-4BEF-A15E-A4AD1B65F76D}" ShortID="645608821">
 									<PropertyList>
-										<Property Name="EndPosition" Type="Real64" Value="97253.4791666667"/>
+										<Property Name="EndPosition" Type="Real64" Value="86447.5416666667"/>
 										<Property Name="OverrideClockSettings" Type="bool" Value="True"/>
 										<Property Name="Tempo" Type="Real64" Value="88.84"/>
 									</PropertyList>
@@ -903,11 +922,70 @@
 																			<Local>
 																				<MusicClip Name="mus_contrarreloj" ID="{289EEB54-10DE-41FE-9E31-508C10DC9A3A}">
 																					<PropertyList>
-																						<Property Name="EndTrimOffset" Type="Real64" Value="97253.4791666667"/>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="86447.5416666667"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="mus_contrarreloj" ID="{F8DB9E4C-AA36-4551-ACAC-4DD082B10B8B}"/>
+																					<PropertyCurveList>
+																						<PropertyCurve PropertyName="Highpass">
+																							<Curve Name="" ID="{BF63FCBD-DA8F-4CF8-9B5D-FA8245F27F67}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>0</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>86.44754</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Lowpass">
+																							<Curve Name="" ID="{D1C4F9C4-EA7E-4BC3-AEC2-36F40A9B4819}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>0</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>86.44754</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Volume">
+																							<Curve Name="" ID="{1110F3C3-A584-4C3A-8A2C-6E729B2467DF}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="3"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>0</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>86.44754</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																					</PropertyCurveList>
 																				</MusicClip>
 																			</Local>
 																		</Reference>
