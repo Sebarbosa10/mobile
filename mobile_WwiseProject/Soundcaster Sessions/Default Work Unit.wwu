@@ -101,7 +101,7 @@
 						</RTPCValue>
 						<RTPCValue>
 							<GameParameterRef Name="ScoreStreak" ID="{9E22FBAB-36E9-47A0-822D-8FA13E54C706}"/>
-							<Value>0</Value>
+							<Value>10</Value>
 						</RTPCValue>
 						<RTPCValue>
 							<GameParameterRef Name="ImpactVelocity" ID="{FC32115A-07B0-49E0-B08F-080AC8A75CC6}"/>
@@ -122,8 +122,8 @@
 					</RTPCValueList>
 					<CurrentStateList ShowAll="true">
 						<CurrentStateRef Name="Playing" ID="{35CA6DBA-CD71-4131-B4AA-1DF99B66B645}"/>
-						<CurrentStateRef Name="Plaza" ID="{FD1B8902-7930-43A5-8A2B-0499D3F8C365}"/>
-						<CurrentStateRef Name="Challenge" ID="{B773DA1B-3941-415B-AC22-E1BAF6B61ED0}"/>
+						<CurrentStateRef Name="Azotea" ID="{F2C1F42B-D3CA-43A7-8715-5E98D0B123FD}"/>
+						<CurrentStateRef Name="Menu" ID="{A90D7E89-566B-4A76-B24E-B0464881A932}"/>
 					</CurrentStateList>
 					<CurrentSwitchList ShowAll="true"/>
 				</SoundcasterSession>

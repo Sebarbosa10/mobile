@@ -56,6 +56,12 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="ball_grab" ID="{58614CC6-2016-4027-A6A3-E02FC10D1F28}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.0326625945317045"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.0105211242001163"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.117302683246074"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Ball\ball_grab.wav</AudioFile>
 									<MediaIDList>
@@ -124,6 +130,12 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="ball_throw_01" ID="{C22C7072-E680-4FF2-A4CA-32830007C482}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.101104384816754"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.0462833406050029"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.439916412158232"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>Ball\ball_throw_01.wav</AudioFile>
 											<MediaIDList>
@@ -146,6 +158,13 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="ball_throw_02" ID="{BE126977-E612-468B-9A4B-8DF977F053E1}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0111879726585224"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0160728621291449"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.0127637434554974"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.106049374636417"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>Ball\ball_throw_02.wav</AudioFile>
 											<MediaIDList>
@@ -168,6 +187,13 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="ball_throw_03" ID="{EBC37136-75A5-486F-BA51-24314FD4207B}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0269608784176847"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.057823989237929"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.0287346204188481"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.254709351367074"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>Ball\ball_throw_03.wav</AudioFile>
 											<MediaIDList>
@@ -274,6 +300,12 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="ball_air" ID="{6D5D58B8-0684-4772-BF82-D79D2C659CA8}">
+									<PropertyList>
+										<Property Name="CrossfadeDuration" Type="Real64" Value="46.316"/>
+										<Property Name="LoopBegin" Type="Real64" Value="0.0739965095986038"/>
+										<Property Name="LoopEnd" Type="Real64" Value="0.732984293193717"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Ball\ball_air.wav</AudioFile>
 									<MediaIDList>
@@ -324,6 +356,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="ball_respawn" ID="{41665C1E-BEE5-4154-B83B-66D3C1E4864B}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.0607366928446771"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.132615728621291"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Ball\ball_respawn.wav</AudioFile>
 									<MediaIDList>
@@ -377,6 +414,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="ball_shake_color" ID="{DB03AAA3-E1C0-465B-849E-D79E5817C4F3}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.262249854566609"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.434496800465386"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Ball\ball_shake_color.wav</AudioFile>
 									<MediaIDList>
@@ -448,6 +490,11 @@
 											</ReferenceList>
 											<ChildrenList>
 												<AudioFileSource Name="ball_hit_rim_01" ID="{7344F042-DB76-4FD5-A035-B38E96F11FA3}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.305759162303665"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="0.539267015706806"/>
+													</PropertyList>
 													<Language>SFX</Language>
 													<AudioFile>Ball\ball_hit_rim_01.wav</AudioFile>
 													<MediaIDList>
@@ -470,6 +517,11 @@
 											</ReferenceList>
 											<ChildrenList>
 												<AudioFileSource Name="ball_hit_rim_02" ID="{268071F1-2F5E-4C0C-B94F-DBB0D342067D}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.271204188481675"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="0.453403141361257"/>
+													</PropertyList>
 													<Language>SFX</Language>
 													<AudioFile>Ball\ball_hit_rim_02.wav</AudioFile>
 													<MediaIDList>
@@ -499,6 +551,12 @@
 											</ReferenceList>
 											<ChildrenList>
 												<AudioFileSource Name="ball_hit_rim_03" ID="{B4A0FC53-F47F-47F6-9D01-7CA3134D856F}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.0205890052356021"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="0.0154057591623037"/>
+														<Property Name="TrimEnd" Type="Real64" Value="0.0859554973821989"/>
+													</PropertyList>
 													<Language>SFX</Language>
 													<AudioFile>Ball\ball_hit_rim_03.wav</AudioFile>
 													<MediaIDList>
@@ -528,6 +586,12 @@
 											</ReferenceList>
 											<ChildrenList>
 												<AudioFileSource Name="ball_hit_rim_04" ID="{1CB615FB-F796-4D76-82CF-6AB04CEA1CE2}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.0467037521815009"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="0.0117190226876091"/>
+														<Property Name="TrimEnd" Type="Real64" Value="0.124428446771379"/>
+													</PropertyList>
 													<Language>SFX</Language>
 													<AudioFile>Ball\ball_hit_rim_04.wav</AudioFile>
 													<MediaIDList>
@@ -591,6 +655,11 @@
 											</ReferenceList>
 											<ChildrenList>
 												<AudioFileSource Name="ball_hit_backboard_01" ID="{E5E94289-8ED4-4A09-B937-769E8F4B0806}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.0866515779522978"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="0.210700152705061"/>
+													</PropertyList>
 													<Language>SFX</Language>
 													<AudioFile>Ball\ball_hit_backboard_01.wav</AudioFile>
 													<MediaIDList>
@@ -613,6 +682,11 @@
 											</ReferenceList>
 											<ChildrenList>
 												<AudioFileSource Name="ball_hit_backboard_02" ID="{3F312B8F-91EE-41EE-B57A-5E4D117F3591}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.0107015706806283"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="0.0661204188481675"/>
+													</PropertyList>
 													<Language>SFX</Language>
 													<AudioFile>Ball\ball_hit_backboard_02.wav</AudioFile>
 													<MediaIDList>
@@ -635,6 +709,11 @@
 											</ReferenceList>
 											<ChildrenList>
 												<AudioFileSource Name="ball_hit_backboard_03" ID="{B9A9D634-AB58-41D4-B555-EE0487C86988}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.0308522033158813"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="0.0576449061954625"/>
+													</PropertyList>
 													<Language>SFX</Language>
 													<AudioFile>Ball\ball_hit_backboard_03.wav</AudioFile>
 													<MediaIDList>
@@ -698,6 +777,11 @@
 											</ReferenceList>
 											<ChildrenList>
 												<AudioFileSource Name="ball_hit_pole_01" ID="{24DC40A1-22AF-415E-A77E-059F24236BB7}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.0463799083769633"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="0.191929864746946"/>
+													</PropertyList>
 													<Language>SFX</Language>
 													<AudioFile>Ball\ball_hit_pole_01.wav</AudioFile>
 													<MediaIDList>
@@ -720,6 +804,11 @@
 											</ReferenceList>
 											<ChildrenList>
 												<AudioFileSource Name="ball_hit_pole_02" ID="{7246C4AB-A318-4B00-83D1-AD7428507AC9}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.0304811663757999"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="0.0609623327515997"/>
+													</PropertyList>
 													<Language>SFX</Language>
 													<AudioFile>Ball\ball_hit_pole_02.wav</AudioFile>
 													<MediaIDList>
@@ -806,6 +895,11 @@
 													</ReferenceList>
 													<ChildrenList>
 														<AudioFileSource Name="ball_bounce_floor_01" ID="{0C0791A2-E379-4EC9-AD26-0532EAE85648}">
+															<PropertyList>
+																<Property Name="LoopBegin" Type="Real64" Value="0"/>
+																<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+																<Property Name="TrimEnd" Type="Real64" Value="0.088224367364747"/>
+															</PropertyList>
 															<Language>SFX</Language>
 															<AudioFile>Ball\ball_bounce_floor_01.wav</AudioFile>
 															<MediaIDList>
@@ -828,6 +922,11 @@
 													</ReferenceList>
 													<ChildrenList>
 														<AudioFileSource Name="ball_bounce_floor_02" ID="{9D06BA4A-E97D-4795-A000-3461C5AF8233}">
+															<PropertyList>
+																<Property Name="LoopBegin" Type="Real64" Value="0"/>
+																<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+																<Property Name="TrimEnd" Type="Real64" Value="0.136509671320535"/>
+															</PropertyList>
 															<Language>SFX</Language>
 															<AudioFile>Ball\ball_bounce_floor_02.wav</AudioFile>
 															<MediaIDList>
@@ -850,6 +949,11 @@
 													</ReferenceList>
 													<ChildrenList>
 														<AudioFileSource Name="ball_bounce_floor_03" ID="{0C3FF828-06C7-4662-9607-043949D2844C}">
+															<PropertyList>
+																<Property Name="LoopBegin" Type="Real64" Value="0"/>
+																<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+																<Property Name="TrimEnd" Type="Real64" Value="0.0716293630017453"/>
+															</PropertyList>
 															<Language>SFX</Language>
 															<AudioFile>Ball\ball_bounce_floor_03.wav</AudioFile>
 															<MediaIDList>
@@ -872,6 +976,11 @@
 													</ReferenceList>
 													<ChildrenList>
 														<AudioFileSource Name="ball_bounce_floor_04" ID="{4DD283E5-6DC7-420C-A4BE-BBA79493DF74}">
+															<PropertyList>
+																<Property Name="LoopBegin" Type="Real64" Value="0"/>
+																<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+																<Property Name="TrimEnd" Type="Real64" Value="0.0457774869109948"/>
+															</PropertyList>
 															<Language>SFX</Language>
 															<AudioFile>Ball\ball_bounce_floor_04.wav</AudioFile>
 															<MediaIDList>
@@ -942,6 +1051,10 @@
 													</ReferenceList>
 													<ChildrenList>
 														<AudioFileSource Name="ball_bounce_soft_01" ID="{1CA989B6-360D-43C8-830B-D7D5A8E48074}">
+															<PropertyList>
+																<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+																<Property Name="TrimEnd" Type="Real64" Value="0.122016670302502"/>
+															</PropertyList>
 															<Language>SFX</Language>
 															<AudioFile>Ball\ball_bounce_soft_01.wav</AudioFile>
 															<MediaIDList>
@@ -971,6 +1084,11 @@
 													</ReferenceList>
 													<ChildrenList>
 														<AudioFileSource Name="ball_bounce_soft_02" ID="{27A0EBE3-5A20-4D64-B6CD-4AA56B64332E}">
+															<PropertyList>
+																<Property Name="LoopBegin" Type="Real64" Value="0"/>
+																<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+																<Property Name="TrimEnd" Type="Real64" Value="0.100745255235602"/>
+															</PropertyList>
 															<Language>SFX</Language>
 															<AudioFile>Ball\ball_bounce_soft_02.wav</AudioFile>
 															<MediaIDList>
@@ -1000,6 +1118,11 @@
 													</ReferenceList>
 													<ChildrenList>
 														<AudioFileSource Name="ball_bounce_soft_03" ID="{F3FDBB8E-69B6-4D55-905C-B216F7736B4A}">
+															<PropertyList>
+																<Property Name="LoopBegin" Type="Real64" Value="0"/>
+																<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+																<Property Name="TrimEnd" Type="Real64" Value="0.102365183246073"/>
+															</PropertyList>
 															<Language>SFX</Language>
 															<AudioFile>Ball\ball_bounce_soft_03.wav</AudioFile>
 															<MediaIDList>
@@ -1127,6 +1250,11 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="net_swish_chain_01" ID="{21D97CC6-BF3D-492D-84D4-EFFBC15F7568}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.372774869109948"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.864921465968587"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>Score\net_swish_chain_01.wav</AudioFile>
 											<MediaIDList>
@@ -1149,6 +1277,11 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="net_swish_chain_02" ID="{DFBAC3AE-9ACE-46B6-B7F8-3329C9AC697B}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.264028795811518"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.75555410122164"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>Score\net_swish_chain_02.wav</AudioFile>
 											<MediaIDList>
@@ -1171,6 +1304,10 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="net_swish_chain_03" ID="{91334F78-4776-439A-83DC-39662F118D38}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0309816753926702"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>Score\net_swish_chain_03.wav</AudioFile>
 											<MediaIDList>
@@ -1202,6 +1339,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="score_clean" ID="{A755D57C-E495-4DEA-AF79-A80ECF3116B5}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.0466838459860384"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.26849520069808"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Score\score_clean.wav</AudioFile>
 									<MediaIDList>
@@ -1224,6 +1366,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="score_rim" ID="{1509BB9C-ABB1-4DB6-AA77-06E77519485F}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.0680820244328098"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.214579952006981"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Score\score_rim.wav</AudioFile>
 									<MediaIDList>
@@ -1246,6 +1393,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="score_backboard" ID="{53DD9B16-BE58-4D7B-B820-C6D4DECCDC27}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.0279689499709133"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.069401214368819"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Score\score_backboard.wav</AudioFile>
 									<MediaIDList>
@@ -1343,6 +1495,12 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="score_flash" ID="{DFC641CB-84E5-4926-B06C-251B0E600FD8}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.120129253926702"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.0121699570971495"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.381587041884817"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Score\score_flash.wav</AudioFile>
 									<MediaIDList>
@@ -1372,6 +1530,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="miss_out" ID="{216FCEA4-9586-4E24-A109-10B18A55EE97}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.0559590968586387"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.148920956951716"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Score\miss_out.wav</AudioFile>
 									<MediaIDList>
@@ -1410,6 +1573,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="timer_tick" ID="{67726A06-9339-46DF-8D80-9D98EA7CF8CC}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.0440567735602094"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Mechanics\timer_tick.wav</AudioFile>
 									<MediaIDList>
@@ -1478,6 +1646,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="timer_urgent" ID="{2D3A6E37-B9FB-424D-BA86-62650037E117}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.0551905722803956"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.193975985311227"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Mechanics\timer_urgent.wav</AudioFile>
 									<MediaIDList>
@@ -1507,6 +1680,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="timer_reset" ID="{F1D0A298-739D-4871-B309-31E2330F5F84}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.147361529232112"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.3399563336242"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Mechanics\timer_reset.wav</AudioFile>
 									<MediaIDList>
@@ -1536,6 +1714,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="timer_out" ID="{B5EAAAAE-B5C7-4A67-B7CB-9EC750751F05}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="0.588132635253053"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.588132635253053"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Mechanics\timer_out.wav</AudioFile>
 									<MediaIDList>
@@ -1565,6 +1748,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="hoop_shrink" ID="{7F8C6204-E773-4429-BB1C-0C3D1BDFF48E}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.743583915066899"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="1.48067364746946"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Mechanics\hoop_shrink.wav</AudioFile>
 									<MediaIDList>
@@ -1595,6 +1783,13 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="hoop_move_loop" ID="{85E256C1-4AAF-4756-A956-8C71C94C17D2}">
+									<PropertyList>
+										<Property Name="CrossfadeDuration" Type="Real64" Value="252.632"/>
+										<Property Name="LoopBegin" Type="Real64" Value="0.6282722513089"/>
+										<Property Name="LoopEnd" Type="Real64" Value="3.71727748691099"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.286212914485166"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Mechanics\hoop_move_loop.wav</AudioFile>
 									<MediaIDList>
@@ -1625,6 +1820,13 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="carousel_loop" ID="{144C95FE-B246-47CC-8D47-B9CF00401B43}">
+									<PropertyList>
+										<Property Name="CrossfadeDuration" Type="Real64" Value="34.211"/>
+										<Property Name="LoopBegin" Type="Real64" Value="0.0968586387434553"/>
+										<Property Name="LoopEnd" Type="Real64" Value="0.93630017452007"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.991273996509599"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Mechanics\carousel_loop.wav</AudioFile>
 									<MediaIDList>
@@ -1647,6 +1849,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="carousel_hoop_done" ID="{8AE61F15-BE12-47DA-8325-8B3DFE14BD3A}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.050565445026178"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.135032722513089"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Mechanics\carousel_hoop_done.wav</AudioFile>
 									<MediaIDList>
@@ -1728,6 +1935,11 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="evasive_dash_01" ID="{CC0484BB-E1D1-4A19-90A0-D6E77A5DB560}">
+											<PropertyList>
+												<Property Name="LoopBegin" Type="Real64" Value="0"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.162791539412449"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>Mechanics\evasive_dash_01.wav</AudioFile>
 											<MediaIDList>
@@ -1750,6 +1962,11 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="evasive_dash_02" ID="{45EB3AD5-9E1D-485B-A59C-E79DAF02530A}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.0623791812100057"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.234482893397324"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>Mechanics\evasive_dash_02.wav</AudioFile>
 											<MediaIDList>
@@ -1779,6 +1996,11 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="evasive_dash_03" ID="{0770F987-B2BB-42C0-AC14-BBE30F1FAAB1}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.036700752617801"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.115748527486911"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>Mechanics\evasive_dash_03.wav</AudioFile>
 											<MediaIDList>
@@ -1877,6 +2099,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="ui_tap_primary" ID="{B1C8EBA2-3163-4F84-ABC4-E7A96F672A27}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.121910740255963"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.248121236910995"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>UI\ui_tap_primary.wav</AudioFile>
 									<MediaIDList>
@@ -1899,6 +2126,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="ui_back" ID="{7EF329D9-BCAE-4A1F-BC74-EEB3CC0E4F05}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>UI\ui_back.wav</AudioFile>
 									<MediaIDList>
@@ -1928,6 +2159,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="ui_disabled" ID="{6CC9EE0D-2AED-4C84-8C8B-7BE865F6F27E}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.0322801047120419"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.0897277486910995"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>UI\ui_disabled.wav</AudioFile>
 									<MediaIDList>
@@ -2023,6 +2259,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="ui_pause_in" ID="{08C9C3ED-43EA-4B96-85BA-22EF077F71FD}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.0802388743455497"/>
+										<Property Name="LoopBegin" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>UI\ui_pause_in.wav</AudioFile>
 									<MediaIDList>
@@ -2081,6 +2322,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="ui_panel_in" ID="{5E653903-0982-4455-9E75-BDE7AEB66688}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.117192699243746"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.011226403432228"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>UI\ui_panel_in.wav</AudioFile>
 									<MediaIDList>
@@ -2110,6 +2356,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="ui_count_up" ID="{80CC6945-8CEA-468D-B3CD-06DD78C94E1D}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="0.0209402268760908"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.0209402268760908"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>UI\ui_count_up.wav</AudioFile>
 									<MediaIDList>
@@ -2139,6 +2390,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="ui_progress_fill" ID="{8257905E-578E-42DB-831A-F5191378B4F6}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="0.0274780759162304"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.0274780759162304"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>UI\ui_progress_fill.wav</AudioFile>
 									<MediaIDList>
@@ -2168,6 +2424,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="ui_unlock" ID="{ECC486A0-7FC4-4527-B418-F161B6D1C24E}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.327751599767307"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="1.00191681210006"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>UI\ui_unlock.wav</AudioFile>
 									<MediaIDList>
@@ -2190,6 +2451,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="ui_confetti" ID="{165A362B-77AE-4272-95C9-E441DADCB241}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.174458696916812"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.39678715823153"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>UI\ui_confetti.wav</AudioFile>
 									<MediaIDList>
@@ -2277,6 +2543,14 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="amb_plaza" ID="{3722A4E5-0337-4E68-A70A-CEA8547A4114}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="2652.632"/>
+												<Property Name="LoopBegin" Type="Real64" Value="7.16230366492148"/>
+												<Property Name="LoopEnd" Type="Real64" Value="38.9947643979058"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="3.72774869109949"/>
+												<Property Name="TrimEnd" Type="Real64" Value="44.7329842931937"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>Ambience\amb_plaza.wav</AudioFile>
 											<MediaIDList>
@@ -2307,6 +2581,14 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="amb_azotea" ID="{A39C3F9F-598B-43D7-925C-3BAD7159015A}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="3157.895"/>
+												<Property Name="LoopBegin" Type="Real64" Value="6.26178010471204"/>
+												<Property Name="LoopEnd" Type="Real64" Value="57.0225130890052"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="4.23455497382199"/>
+												<Property Name="TrimEnd" Type="Real64" Value="58.7329842931937"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>Ambience\amb_azotea.wav</AudioFile>
 											<MediaIDList>
@@ -2337,6 +2619,14 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="amb_playa" ID="{4BF48B1A-46C2-4CF6-B32D-3C2DBA20B96C}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="2842.105"/>
+												<Property Name="LoopBegin" Type="Real64" Value="3.71727748691099"/>
+												<Property Name="LoopEnd" Type="Real64" Value="55.1832460732984"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="1.8848167539267"/>
+												<Property Name="TrimEnd" Type="Real64" Value="57.9581151832461"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>Ambience\amb_playa.wav</AudioFile>
 											<MediaIDList>
@@ -2367,6 +2657,14 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="amb_nevado" ID="{E8098A33-4981-4E29-BBA3-16004A8E523B}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="2236.842"/>
+												<Property Name="LoopBegin" Type="Real64" Value="4.66841186736475"/>
+												<Property Name="LoopEnd" Type="Real64" Value="38.0890052356021"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="3.53403141361257"/>
+												<Property Name="TrimEnd" Type="Real64" Value="39.7033158813264"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>Ambience\amb_nevado.wav</AudioFile>
 											<MediaIDList>
@@ -2397,6 +2695,14 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="amb_desierto" ID="{BEA42184-B77F-4E72-84E4-386FD7359C1C}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="3789.474"/>
+												<Property Name="LoopBegin" Type="Real64" Value="7.28534031413613"/>
+												<Property Name="LoopEnd" Type="Real64" Value="56.0089005235602"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="2.40732984293194"/>
+												<Property Name="TrimEnd" Type="Real64" Value="58.8596858638743"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>Ambience\amb_desierto.wav</AudioFile>
 											<MediaIDList>
@@ -2427,6 +2733,14 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="amb_espacio" ID="{112BD89F-7E29-4B68-8FD6-C927A5298CBB}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="4000"/>
+												<Property Name="LoopBegin" Type="Real64" Value="10.3141361256544"/>
+												<Property Name="LoopEnd" Type="Real64" Value="50.3664921465969"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="3.7696335078534"/>
+												<Property Name="TrimEnd" Type="Real64" Value="52.4083769633508"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>Ambience\amb_espacio.wav</AudioFile>
 											<MediaIDList>

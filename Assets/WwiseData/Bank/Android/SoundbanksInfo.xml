@@ -9,13 +9,13 @@
 	</RootPaths>
 	<DialogueEvents/>
 	<SoundBanks>
-		<SoundBank Id="1116324257" Type="User" Language="SFX" Hash="{FF87C528-D3A6-AAFA-43FB-94102169A2F4}">
+		<SoundBank Id="1116324257" Type="User" Language="SFX" Hash="{ACCB54A2-926C-33F7-8D21-586A02F91B70}">
 			<ShortName>Amb_Desierto</ShortName>
 			<Path>Amb_Desierto.bnk</Path>
 			<Media>
 				<File Id="300589693" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ambience\amb_desierto.wav</ShortName>
-					<CachePath>SFX/Ambience/amb_desierto_56CEF360.wem</CachePath>
+					<CachePath>SFX/Ambience/amb_desierto_7389B12F.wem</CachePath>
 				</File>
 			</Media>
 			<StateGroups>
@@ -101,13 +101,13 @@
 				</StateGroup>
 			</StateGroups>
 		</SoundBank>
-		<SoundBank Id="1804037722" Type="User" Language="SFX" Hash="{58A1F696-8B33-19E7-5C8D-A8D5BA56C64B}">
+		<SoundBank Id="1804037722" Type="User" Language="SFX" Hash="{9AB0AFEA-3E9E-DE30-F9FE-F4AC80ACB98A}">
 			<ShortName>Amb_Espacio</ShortName>
 			<Path>Amb_Espacio.bnk</Path>
 			<Media>
 				<File Id="207063030" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ambience\amb_espacio.wav</ShortName>
-					<CachePath>SFX/Ambience/amb_espacio_56CEF360.wem</CachePath>
+					<CachePath>SFX/Ambience/amb_espacio_CA987B88.wem</CachePath>
 				</File>
 			</Media>
 			<StateGroups>
@@ -124,13 +124,13 @@
 				</StateGroup>
 			</StateGroups>
 		</SoundBank>
-		<SoundBank Id="2178210896" Type="User" Language="SFX" Hash="{AD8E91C2-4232-597E-7902-B5D758366627}">
+		<SoundBank Id="2178210896" Type="User" Language="SFX" Hash="{317BAB0A-CB3B-1163-04D5-5BBF21E4876E}">
 			<ShortName>Amb_Azotea</ShortName>
 			<Path>Amb_Azotea.bnk</Path>
 			<Media>
 				<File Id="445611676" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ambience\amb_azotea.wav</ShortName>
-					<CachePath>SFX/Ambience/amb_azotea_56CEF360.wem</CachePath>
+					<CachePath>SFX/Ambience/amb_azotea_D5F83437.wem</CachePath>
 				</File>
 			</Media>
 			<StateGroups>
@@ -147,13 +147,13 @@
 				</StateGroup>
 			</StateGroups>
 		</SoundBank>
-		<SoundBank Id="2773008625" Type="User" Language="SFX" Hash="{4E8DE12E-A035-9048-7DE7-7E709388BC36}">
+		<SoundBank Id="2773008625" Type="User" Language="SFX" Hash="{03024652-08D8-020A-756D-0DA9DEC665EB}">
 			<ShortName>Amb_Playa</ShortName>
 			<Path>Amb_Playa.bnk</Path>
 			<Media>
 				<File Id="605226269" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ambience\amb_playa.wav</ShortName>
-					<CachePath>SFX/Ambience/amb_playa_56CEF360.wem</CachePath>
+					<CachePath>SFX/Ambience/amb_playa_CDF32596.wem</CachePath>
 				</File>
 			</Media>
 			<StateGroups>
@@ -170,13 +170,13 @@
 				</StateGroup>
 			</StateGroups>
 		</SoundBank>
-		<SoundBank Id="2823341352" Type="User" Language="SFX" Hash="{62DFBB75-1E17-5934-DAF6-0EA453A8F9F9}">
+		<SoundBank Id="2823341352" Type="User" Language="SFX" Hash="{B1F6006B-7AC6-CD3D-2217-EFE6175B1370}">
 			<ShortName>Amb_Plaza</ShortName>
 			<Path>Amb_Plaza.bnk</Path>
 			<Media>
 				<File Id="49830671" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ambience\amb_plaza.wav</ShortName>
-					<CachePath>SFX/Ambience/amb_plaza_56CEF360.wem</CachePath>
+					<CachePath>SFX/Ambience/amb_plaza_90C332AE.wem</CachePath>
 				</File>
 			</Media>
 			<StateGroups>
@@ -193,13 +193,13 @@
 				</StateGroup>
 			</StateGroups>
 		</SoundBank>
-		<SoundBank Id="2853637585" Type="User" Language="SFX" Hash="{C596112E-84C9-9831-CA0D-1969EE8A421A}">
+		<SoundBank Id="2853637585" Type="User" Language="SFX" Hash="{D2230800-E240-9228-FD6D-EBA51A4B0602}">
 			<ShortName>Amb_Nevado</ShortName>
 			<Path>Amb_Nevado.bnk</Path>
 			<Media>
 				<File Id="394124802" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ambience\amb_nevado.wav</ShortName>
-					<CachePath>SFX/Ambience/amb_nevado_56CEF360.wem</CachePath>
+					<CachePath>SFX/Ambience/amb_nevado_E8FA2763.wem</CachePath>
 				</File>
 			</Media>
 			<StateGroups>
@@ -216,25 +216,25 @@
 				</StateGroup>
 			</StateGroups>
 		</SoundBank>
-		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{29106D96-FEAC-BDA1-F868-6299ED6F7290}">
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{DC7DD7A9-D878-DD03-C44C-2C7A78B069D9}">
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
 			<Media>
 				<File Id="16533237" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Mechanics\hoop_move_loop.wav</ShortName>
-					<CachePath>SFX/Mechanics/hoop_move_loop_806A9D1A.wem</CachePath>
+					<CachePath>SFX/Mechanics/hoop_move_loop_1366013E.wem</CachePath>
 				</File>
 				<File Id="31223932" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_bounce_floor_02.wav</ShortName>
-					<CachePath>SFX/Ball/ball_bounce_floor_02_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_bounce_floor_02_F0C24216.wem</CachePath>
 				</File>
 				<File Id="49830671" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>Ambience\amb_plaza.wav</ShortName>
-					<CachePath>SFX/Ambience/amb_plaza_56CEF360.wem</CachePath>
+					<CachePath>SFX/Ambience/amb_plaza_90C332AE.wem</CachePath>
 				</File>
 				<File Id="55105976" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_bounce_soft_02.wav</ShortName>
-					<CachePath>SFX/Ball/ball_bounce_soft_02_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_bounce_soft_02_48620C55.wem</CachePath>
 				</File>
 				<File Id="65038838" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>UI\ui_onboarding.wav</ShortName>
@@ -242,11 +242,11 @@
 				</File>
 				<File Id="70454762" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_hit_backboard_02.wav</ShortName>
-					<CachePath>SFX/Ball/ball_hit_backboard_02_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_hit_backboard_02_75D42CD2.wem</CachePath>
 				</File>
 				<File Id="73386079" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_bounce_floor_03.wav</ShortName>
-					<CachePath>SFX/Ball/ball_bounce_floor_03_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_bounce_floor_03_CB6F084A.wem</CachePath>
 				</File>
 				<File Id="80480774" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>UI\ui_select.wav</ShortName>
@@ -254,39 +254,39 @@
 				</File>
 				<File Id="110242716" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Mechanics\timer_tick.wav</ShortName>
-					<CachePath>SFX/Mechanics/timer_tick_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Mechanics/timer_tick_DE20FA9A.wem</CachePath>
 				</File>
 				<File Id="126317087" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Mechanics\hoop_shrink.wav</ShortName>
-					<CachePath>SFX/Mechanics/hoop_shrink_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Mechanics/hoop_shrink_9D8C2F5A.wem</CachePath>
 				</File>
 				<File Id="145353523" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Score\score_backboard.wav</ShortName>
-					<CachePath>SFX/Score/score_backboard_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Score/score_backboard_C2FDF7A8.wem</CachePath>
 				</File>
 				<File Id="147025549" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>UI\ui_pause_in.wav</ShortName>
-					<CachePath>SFX/UI/ui_pause_in_A2498ED0.wem</CachePath>
+					<CachePath>SFX/UI/ui_pause_in_A53429B9.wem</CachePath>
 				</File>
 				<File Id="147184812" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Score\net_swish_chain_02.wav</ShortName>
-					<CachePath>SFX/Score/net_swish_chain_02_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Score/net_swish_chain_02_4F1DB096.wem</CachePath>
 				</File>
 				<File Id="174331190" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Score\score_clean.wav</ShortName>
-					<CachePath>SFX/Score/score_clean_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Score/score_clean_9329383D.wem</CachePath>
 				</File>
 				<File Id="178224488" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_bounce_soft_01.wav</ShortName>
-					<CachePath>SFX/Ball/ball_bounce_soft_01_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_bounce_soft_01_2CF6FE11.wem</CachePath>
 				</File>
 				<File Id="207063030" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>Ambience\amb_espacio.wav</ShortName>
-					<CachePath>SFX/Ambience/amb_espacio_56CEF360.wem</CachePath>
+					<CachePath>SFX/Ambience/amb_espacio_CA987B88.wem</CachePath>
 				</File>
 				<File Id="215802003" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_bounce_floor_04.wav</ShortName>
-					<CachePath>SFX/Ball/ball_bounce_floor_04_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_bounce_floor_04_6ED619EC.wem</CachePath>
 				</File>
 				<File Id="226821835" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Mechanics\challenge_start.wav</ShortName>
@@ -294,71 +294,71 @@
 				</File>
 				<File Id="250282971" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Mechanics\carousel_hoop_done.wav</ShortName>
-					<CachePath>SFX/Mechanics/carousel_hoop_done_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Mechanics/carousel_hoop_done_DE7E706B.wem</CachePath>
 				</File>
 				<File Id="257032538" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Mechanics\carousel_loop.wav</ShortName>
-					<CachePath>SFX/Mechanics/carousel_loop_806A9D1A.wem</CachePath>
+					<CachePath>SFX/Mechanics/carousel_loop_EDDFC23A.wem</CachePath>
 				</File>
 				<File Id="258783750" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>UI\ui_count_up.wav</ShortName>
-					<CachePath>SFX/UI/ui_count_up_A2498ED0.wem</CachePath>
+					<CachePath>SFX/UI/ui_count_up_10F57B6A.wem</CachePath>
 				</File>
 				<File Id="279076994" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_throw_01.wav</ShortName>
-					<CachePath>SFX/Ball/ball_throw_01_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_throw_01_9ECE7341.wem</CachePath>
 				</File>
 				<File Id="300589693" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>Ambience\amb_desierto.wav</ShortName>
-					<CachePath>SFX/Ambience/amb_desierto_56CEF360.wem</CachePath>
+					<CachePath>SFX/Ambience/amb_desierto_7389B12F.wem</CachePath>
 				</File>
 				<File Id="315562530" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Score\score_flash.wav</ShortName>
-					<CachePath>SFX/Score/score_flash_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Score/score_flash_5F6EFF67.wem</CachePath>
 				</File>
 				<File Id="328062473" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>UI\ui_unlock.wav</ShortName>
-					<CachePath>SFX/UI/ui_unlock_A2498ED0.wem</CachePath>
+					<CachePath>SFX/UI/ui_unlock_9CFF1138.wem</CachePath>
 				</File>
 				<File Id="355924840" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_hit_pole_02.wav</ShortName>
-					<CachePath>SFX/Ball/ball_hit_pole_02_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_hit_pole_02_91390A48.wem</CachePath>
 				</File>
 				<File Id="394124802" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>Ambience\amb_nevado.wav</ShortName>
-					<CachePath>SFX/Ambience/amb_nevado_56CEF360.wem</CachePath>
+					<CachePath>SFX/Ambience/amb_nevado_E8FA2763.wem</CachePath>
 				</File>
 				<File Id="395448578" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_throw_03.wav</ShortName>
-					<CachePath>SFX/Ball/ball_throw_03_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_throw_03_7CE90A7D.wem</CachePath>
 				</File>
 				<File Id="421558589" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>UI\ui_progress_fill.wav</ShortName>
-					<CachePath>SFX/UI/ui_progress_fill_A2498ED0.wem</CachePath>
+					<CachePath>SFX/UI/ui_progress_fill_D85D6FE6.wem</CachePath>
 				</File>
 				<File Id="430234834" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Score\net_swish_chain_01.wav</ShortName>
-					<CachePath>SFX/Score/net_swish_chain_01_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Score/net_swish_chain_01_20AF9131.wem</CachePath>
 				</File>
 				<File Id="445611676" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>Ambience\amb_azotea.wav</ShortName>
-					<CachePath>SFX/Ambience/amb_azotea_56CEF360.wem</CachePath>
+					<CachePath>SFX/Ambience/amb_azotea_D5F83437.wem</CachePath>
 				</File>
 				<File Id="455885797" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Score\score_rim.wav</ShortName>
-					<CachePath>SFX/Score/score_rim_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Score/score_rim_C8D1B256.wem</CachePath>
 				</File>
 				<File Id="474257653" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_bounce_soft_03.wav</ShortName>
-					<CachePath>SFX/Ball/ball_bounce_soft_03_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_bounce_soft_03_39776E7D.wem</CachePath>
 				</File>
 				<File Id="536203431" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_hit_backboard_03.wav</ShortName>
-					<CachePath>SFX/Ball/ball_hit_backboard_03_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_hit_backboard_03_8663771E.wem</CachePath>
 				</File>
 				<File Id="539240788" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Mechanics\timer_urgent.wav</ShortName>
-					<CachePath>SFX/Mechanics/timer_urgent_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Mechanics/timer_urgent_E3EFA0C6.wem</CachePath>
 				</File>
 				<File Id="550804673" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Score\score_plus_one.wav</ShortName>
@@ -366,35 +366,35 @@
 				</File>
 				<File Id="557746558" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_hit_rim_04.wav</ShortName>
-					<CachePath>SFX/Ball/ball_hit_rim_04_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_hit_rim_04_DCBC835E.wem</CachePath>
 				</File>
 				<File Id="605226269" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>Ambience\amb_playa.wav</ShortName>
-					<CachePath>SFX/Ambience/amb_playa_56CEF360.wem</CachePath>
+					<CachePath>SFX/Ambience/amb_playa_CDF32596.wem</CachePath>
 				</File>
 				<File Id="624077228" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>UI\ui_tap_primary.wav</ShortName>
-					<CachePath>SFX/UI/ui_tap_primary_A2498ED0.wem</CachePath>
+					<CachePath>SFX/UI/ui_tap_primary_43A83A58.wem</CachePath>
 				</File>
 				<File Id="635097245" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_respawn.wav</ShortName>
-					<CachePath>SFX/Ball/ball_respawn_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_respawn_EB97B5B7.wem</CachePath>
 				</File>
 				<File Id="656819671" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Mechanics\evasive_dash_02.wav</ShortName>
-					<CachePath>SFX/Mechanics/evasive_dash_02_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Mechanics/evasive_dash_02_7BF6FE76.wem</CachePath>
 				</File>
 				<File Id="662472069" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Mechanics\timer_out.wav</ShortName>
-					<CachePath>SFX/Mechanics/timer_out_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Mechanics/timer_out_2E0CEA53.wem</CachePath>
 				</File>
 				<File Id="700273660" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_hit_backboard_01.wav</ShortName>
-					<CachePath>SFX/Ball/ball_hit_backboard_01_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_hit_backboard_01_E33FFE25.wem</CachePath>
 				</File>
 				<File Id="739020898" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>UI\ui_confetti.wav</ShortName>
-					<CachePath>SFX/UI/ui_confetti_A2498ED0.wem</CachePath>
+					<CachePath>SFX/UI/ui_confetti_02581A41.wem</CachePath>
 				</File>
 				<File Id="764618094" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>UI\ui_back.wav</ShortName>
@@ -402,35 +402,35 @@
 				</File>
 				<File Id="796011168" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>UI\ui_disabled.wav</ShortName>
-					<CachePath>SFX/UI/ui_disabled_A2498ED0.wem</CachePath>
+					<CachePath>SFX/UI/ui_disabled_C85BE7E9.wem</CachePath>
 				</File>
 				<File Id="800218913" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Score\miss_out.wav</ShortName>
-					<CachePath>SFX/Score/miss_out_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Score/miss_out_8B4D9B22.wem</CachePath>
 				</File>
 				<File Id="802327772" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>UI\ui_panel_in.wav</ShortName>
-					<CachePath>SFX/UI/ui_panel_in_A2498ED0.wem</CachePath>
+					<CachePath>SFX/UI/ui_panel_in_7DF32B58.wem</CachePath>
 				</File>
 				<File Id="810157620" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Score\net_swish_chain_03.wav</ShortName>
-					<CachePath>SFX/Score/net_swish_chain_03_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Score/net_swish_chain_03_EF55CCEC.wem</CachePath>
 				</File>
 				<File Id="813599869" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_hit_rim_02.wav</ShortName>
-					<CachePath>SFX/Ball/ball_hit_rim_02_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_hit_rim_02_F35CE308.wem</CachePath>
 				</File>
 				<File Id="852080839" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Mechanics\evasive_dash_01.wav</ShortName>
-					<CachePath>SFX/Mechanics/evasive_dash_01_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Mechanics/evasive_dash_01_F046BEB7.wem</CachePath>
 				</File>
 				<File Id="863270278" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Mechanics\timer_reset.wav</ShortName>
-					<CachePath>SFX/Mechanics/timer_reset_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Mechanics/timer_reset_F0302B92.wem</CachePath>
 				</File>
 				<File Id="891259082" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_bounce_floor_01.wav</ShortName>
-					<CachePath>SFX/Ball/ball_bounce_floor_01_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_bounce_floor_01_4A7B6B82.wem</CachePath>
 				</File>
 				<File Id="891281523" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>UI\ui_tab.wav</ShortName>
@@ -438,15 +438,15 @@
 				</File>
 				<File Id="893588000" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_hit_pole_01.wav</ShortName>
-					<CachePath>SFX/Ball/ball_hit_pole_01_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_hit_pole_01_20CC2FBA.wem</CachePath>
 				</File>
 				<File Id="913725191" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Mechanics\evasive_dash_03.wav</ShortName>
-					<CachePath>SFX/Mechanics/evasive_dash_03_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Mechanics/evasive_dash_03_DB6931DF.wem</CachePath>
 				</File>
 				<File Id="926442054" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_hit_rim_03.wav</ShortName>
-					<CachePath>SFX/Ball/ball_hit_rim_03_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_hit_rim_03_FC2F8FA8.wem</CachePath>
 				</File>
 				<File Id="931103629" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>UI\ui_pause_out.wav</ShortName>
@@ -454,15 +454,15 @@
 				</File>
 				<File Id="948460902" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_grab.wav</ShortName>
-					<CachePath>SFX/Ball/ball_grab_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_grab_1470CAC1.wem</CachePath>
 				</File>
 				<File Id="955152131" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_throw_02.wav</ShortName>
-					<CachePath>SFX/Ball/ball_throw_02_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_throw_02_34E2D77A.wem</CachePath>
 				</File>
 				<File Id="986075927" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_shake_color.wav</ShortName>
-					<CachePath>SFX/Ball/ball_shake_color_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_shake_color_B96611B7.wem</CachePath>
 				</File>
 				<File Id="998934765" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>UI\ui_equip.wav</ShortName>
@@ -470,7 +470,7 @@
 				</File>
 				<File Id="1001252541" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_hit_rim_01.wav</ShortName>
-					<CachePath>SFX/Ball/ball_hit_rim_01_A2498ED0.wem</CachePath>
+					<CachePath>SFX/Ball/ball_hit_rim_01_6D11895C.wem</CachePath>
 				</File>
 				<File Id="1032800889" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>UI\ui_tap.wav</ShortName>
@@ -478,7 +478,7 @@
 				</File>
 				<File Id="1058303442" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Ball\ball_air.wav</ShortName>
-					<CachePath>SFX/Ball/ball_air_806A9D1A.wem</CachePath>
+					<CachePath>SFX/Ball/ball_air_5B5BADF9.wem</CachePath>
 				</File>
 			</Media>
 			<Events>
@@ -790,7 +790,7 @@
 				</StateGroup>
 			</StateGroups>
 		</SoundBank>
-		<SoundBank Id="3991942870" Type="User" Language="SFX" Hash="{79F5D87A-A660-1EB0-5C45-AB692E34E487}">
+		<SoundBank Id="3991942870" Type="User" Language="SFX" Hash="{F7908094-D844-8DD6-CFDC-02A11030665B}">
 			<ShortName>Music</ShortName>
 			<Path>Music.bnk</Path>
 			<Media>
@@ -916,5 +916,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{59E3BC60-7829-D017-368D-B6C00AE802E4}</FileHash>
+	<FileHash>{93613B3B-544C-D144-45B2-AE90A4BF3520}</FileHash>
 </SoundBanksInfo>

@@ -27,11 +27,11 @@ Trigger	ID	Name			Wwise Object Path	Notes
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	284942072	base	C:\Users\sebas\OneDrive\Escritorio\Repos\mobile\mobile_WwiseProject\.cache\iOS\SFX\Music\mus_endless_base_56CEF360.wem		\Interactive Music Hierarchy\Default Work Unit\Music\Endless\mus_endless\base		230698
-	364965175	perc	C:\Users\sebas\OneDrive\Escritorio\Repos\mobile\mobile_WwiseProject\.cache\iOS\SFX\Music\mus_endless_perc_56CEF360.wem		\Interactive Music Hierarchy\Default Work Unit\Music\Endless\mus_endless\perc		415447
+	364965175	perc	C:\Users\sebas\OneDrive\Escritorio\Repos\mobile\mobile_WwiseProject\.cache\iOS\SFX\Music\mus_endless_perc_56CEF360.wem		\Interactive Music Hierarchy\Default Work Unit\Music\Endless\mus_endless\perc		448959
 	416592740	stg_derrota	C:\Users\sebas\OneDrive\Escritorio\Repos\mobile\mobile_WwiseProject\.cache\iOS\SFX\Stingers\stg_derrota_56CEF360.wem		\Interactive Music Hierarchy\Default Work Unit\Stingers\stg_derrota\stg_derrota		45257
 	418870367	mus_contrarreloj	C:\Users\sebas\OneDrive\Escritorio\Repos\mobile\mobile_WwiseProject\.cache\iOS\SFX\Music\mus_contrarreloj_56CEF360.wem		\Interactive Music Hierarchy\Default Work Unit\Music\TimeAttack\mus_contrarreloj\mus_contrarreloj		1793990
 	456202160	stg_victoria	C:\Users\sebas\OneDrive\Escritorio\Repos\mobile\mobile_WwiseProject\.cache\iOS\SFX\Stingers\stg_victoria_56CEF360.wem		\Interactive Music Hierarchy\Default Work Unit\Stingers\stg_victoria\stg_victoria		27933
-	596691580	lead	C:\Users\sebas\OneDrive\Escritorio\Repos\mobile\mobile_WwiseProject\.cache\iOS\SFX\Music\mus_endless_lead_56CEF360.wem		\Interactive Music Hierarchy\Default Work Unit\Music\Endless\mus_endless\lead		189078
+	596691580	lead	C:\Users\sebas\OneDrive\Escritorio\Repos\mobile\mobile_WwiseProject\.cache\iOS\SFX\Music\mus_endless_lead_56CEF360.wem		\Interactive Music Hierarchy\Default Work Unit\Music\Endless\mus_endless\lead		343321
 	644153017	mus_menu	C:\Users\sebas\OneDrive\Escritorio\Repos\mobile\mobile_WwiseProject\.cache\iOS\SFX\Music\mus_menu_56CEF360.wem		\Interactive Music Hierarchy\Default Work Unit\Music\Menu\mus_menu\mus_menu		331858
 	679515709	stg_nuevo_record	C:\Users\sebas\OneDrive\Escritorio\Repos\mobile\mobile_WwiseProject\.cache\iOS\SFX\Stingers\stg_nuevo_record_56CEF360.wem		\Interactive Music Hierarchy\Default Work Unit\Stingers\stg_nuevo_record\stg_nuevo_record		14564
 	709770189	stg_game_over	C:\Users\sebas\OneDrive\Escritorio\Repos\mobile\mobile_WwiseProject\.cache\iOS\SFX\Stingers\stg_game_over_56CEF360.wem		\Interactive Music Hierarchy\Default Work Unit\Stingers\stg_game_over\stg_game_over		27488
