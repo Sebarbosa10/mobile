@@ -1,6 +1,133 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{F82D2F5D-2ADE-48DD-8342-BC9FCFB95C11}" SchemaVersion="119">
 	<SoundcasterSessions>
-		<WorkUnit Name="Default Work Unit" ID="{F82D2F5D-2ADE-48DD-8342-BC9FCFB95C11}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{F82D2F5D-2ADE-48DD-8342-BC9FCFB95C11}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundcasterSession Name="Hoop_Rush_Partida" ID="{2037F244-7429-4C9E-B6EA-03B038FE14C5}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Play_Music" ID="{32474A25-A778-452B-BBEA-AF9C07AE7B41}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_ball_throw" ID="{6A1E9D4C-3FB6-4899-962B-79FE36CB0E8E}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="0" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_net_swish_chain" ID="{827C42CC-270B-4B76-86E8-3889A60B3F26}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="0" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_timer_tick" ID="{B64F06F2-A2D8-499C-AD79-093E88D53417}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="0" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_stg_nuevo_record" ID="{056A6ABE-E83E-4507-89A1-14E494E902B6}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="0" Y="4"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Stop_Music" ID="{1D7766DF-8BDD-4B93-ACE2-217560F12B64}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_ball_hit_rim" ID="{11CDE417-A280-48EA-9B76-B769898DEF17}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="1" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_Score_Clean" ID="{E3687BDE-2F9F-4E0C-9BCB-AD13D8309531}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="1" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_timer_urgent" ID="{561EB8B4-6A7F-4A3F-8909-579EC1EA4270}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="1" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_stg_victoria" ID="{D1D42E52-6F6B-426F-A651-AA828337CDFA}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="1" Y="4"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_Ambience" ID="{5F204DA2-7E94-425B-B070-63128EF8D605}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="2" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_ball_hit_backboard" ID="{1C671B9F-9713-4A7E-9AEF-AFE90EF61FA1}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="2" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_Score_Rim" ID="{B95A40B2-794F-4CE7-B3AD-62488ECFD3BC}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="2" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_timer_out" ID="{B1F27975-75DF-43C3-AAD8-51546CD845AF}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="2" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_stg_derrota" ID="{267643AF-ABC3-4B54-B622-27CCA6F069AC}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="2" Y="4"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Stop_Ambience" ID="{8DB6529A-0B69-45C8-A5A3-FEE69C49080B}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="3" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_ball_bounce_floor" ID="{6C2C57AF-E253-4DE3-9E48-4E0378B5F3A1}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="3" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_Score_Backboard" ID="{8ED9328F-1183-4714-8051-30AD8AE5A264}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="3" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_hoop_shrink" ID="{D2E82B57-A874-41B4-8997-E5792BDB83ED}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="3" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_stg_game_over" ID="{003807BD-37D5-4ADC-96D1-9680751EB869}" WorkUnitID="{7D765E85-91E8-4A79-9EC1-090C3B9C8C21}"/>
+							<Position X="3" Y="4"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true">
+						<RTPCValue>
+							<GameParameterRef Name="CarouselHoopIndex" ID="{C442336B-9F6E-423E-B981-0E3D82C62CB3}"/>
+							<Value>1</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="MusicVolume" ID="{AC3BF056-9A9C-425C-A16C-F48D4CCEE00D}"/>
+							<Value>100</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="TimerRemaining" ID="{0A89F39B-04E3-45AA-AACB-907B90155ECF}"/>
+							<Value>1</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="ScoreStreak" ID="{9E22FBAB-36E9-47A0-822D-8FA13E54C706}"/>
+							<Value>0</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="ImpactVelocity" ID="{FC32115A-07B0-49E0-B08F-080AC8A75CC6}"/>
+							<Value>1</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="ThrowForce" ID="{EF7FA386-3BBF-4D42-8480-E48E3C140B79}"/>
+							<Value>0.5</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="SFXVolume" ID="{5F2479A9-C6D2-4D52-9C81-2019C0669E6D}"/>
+							<Value>100</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="Score" ID="{52D8BE30-C372-4F9C-85C6-AC6420FE02E3}"/>
+							<Value>0</Value>
+						</RTPCValue>
+					</RTPCValueList>
+					<CurrentStateList ShowAll="true">
+						<CurrentStateRef Name="Playing" ID="{35CA6DBA-CD71-4131-B4AA-1DF99B66B645}"/>
+						<CurrentStateRef Name="Plaza" ID="{FD1B8902-7930-43A5-8A2B-0499D3F8C365}"/>
+						<CurrentStateRef Name="Challenge" ID="{B773DA1B-3941-415B-AC22-E1BAF6B61ED0}"/>
+					</CurrentStateList>
+					<CurrentSwitchList ShowAll="true"/>
+				</SoundcasterSession>
+			</ChildrenList>
+		</WorkUnit>
 	</SoundcasterSessions>
 </WwiseDocument>

@@ -32,10 +32,13 @@
 				</StateGroup>
 			</StateGroups>
 		</SoundBank>
-		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{9CFC0539-0885-48BF-55FB-7D4AABBC75F3}">
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{09C0BAF2-8DC5-57F3-8096-B5E58733D8E5}">
 			<ShortName>Init</ShortName>
 			<Path>Init.bnk</Path>
 			<Plugins>
+				<Custom>
+					<Plugin Id="963610331" Name="Master_Limiter" LibName="Wwise Peak Limiter" LibId="7208963"/>
+				</Custom>
 				<AudioDevices>
 					<Plugin Id="2317455096" Name="No_Output" LibName="No Output" LibId="11862023"/>
 					<Plugin Id="3859886410" Name="System" LibName="System" LibId="11403271"/>
@@ -48,7 +51,13 @@
 				<Bus Id="1551306167" Name="UI"/>
 				<Bus Id="1777984502" Name="Ball"/>
 				<Bus Id="2940432316" Name="Stingers"/>
-				<Bus Id="3803692087" Name="Master Audio Bus"/>
+				<Bus Id="3803692087" Name="Master Audio Bus">
+					<PluginRefs>
+						<Custom>
+							<PluginRef Id="963610331"/>
+						</Custom>
+					</PluginRefs>
+				</Bus>
 				<Bus Id="3991942870" Name="Music"/>
 			</Busses>
 			<GameParameters>
@@ -907,5 +916,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{B82196DA-9D73-87EE-AEDA-4BBAA0DCC92E}</FileHash>
+	<FileHash>{59E3BC60-7829-D017-368D-B6C00AE802E4}</FileHash>
 </SoundBanksInfo>
